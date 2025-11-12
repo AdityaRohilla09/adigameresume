@@ -1,0 +1,28 @@
+# Aditya Rohilla – Gamified Resume
+
+An interactive gamified portfolio built using Webpack, JavaScript, and Canvas-based game mechanics.  
+Created as a college project to represent my resume through a playful, interactive experience.
+
+## 🧠 Features
+- Interactive canvas-based game UI
+- Resume integrated within gameplay
+- Retro-style theme
+- Hosted on GitHub Pages
+
+## 🚀 Tech Stack
+- JavaScript (ES6)
+- Webpack
+- HTML5 Canvas
+
+## 📄 Resume
+Click the "Resume" option in-game to open my latest PDF resume.
+
+## 🔗 Live Demo
+👉 [Your GitHub Pages Link – once deployed]
+
+---
+
+### 🎮 How to Run Locally
+```bash
+npm install
+npm start

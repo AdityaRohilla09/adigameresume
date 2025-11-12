@@ -11,7 +11,7 @@ module.exports = {
   plugins: [
     new CleanWebpackPlugin(),
     new HtmlWebpackPlugin({
-      title: 'Ryan Coughlin',
+      title: 'Aditya Gamified Resume',
       template: 'index.html',
       favicon: './favicon.ico'
     }),

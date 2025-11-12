@@ -3,11 +3,7 @@ export function distance(x) {
 }
 
 export function showResume(app) {
-    showPDF(app, 'ryan_coughlin_resume.pdf');
-}
-
-export function showChinese(app) {
-    showPDF(app, 'ryan_coughlin_sample_chinese.pdf');
+    showPDF(app, 'Aditya_Resume.pdf');
 }
 
 function showPDF(app, name) {
